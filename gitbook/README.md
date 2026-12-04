@@ -1,4 +1,4 @@
-# Champion Plumbing
+# Edmond Plumbing Knowledge Base
 
 Promotional and educational information on Champion Plumbing.
 

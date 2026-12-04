@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "Champion Plumbing Knowledge Base"
+  title: "Edmond Plumbing Knowledge Base"
   structure:
     - type: space
       key: knowledge-base
-      title: "Champion Plumbing Knowledge Base"
+      title: "Edmond Plumbing Knowledge Base"
       path: knowledge-base
       default: true
       content:

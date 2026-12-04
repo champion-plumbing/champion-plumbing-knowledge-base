@@ -29,6 +29,9 @@
 ## Fixtures, Kitchen & Bath
 
 * [Overflowing Toilet Emergency](overflowing-toilet-emergency.md)
+* [Batch Feed Garbage Disposal](batch-feed-garbage-disposal.md)
+* [Anti-Jam Garbage Disposal Technology](anti-jam-garbage-disposal-technology.md)
+* [Electrical Safety Standards Compliance (Garbage Disposal)](electrical-safety-standards-compliance-garbage-disposal.md)
 
 ## Gas, Backflow & Sump
 
