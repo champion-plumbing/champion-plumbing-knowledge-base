@@ -23,7 +23,8 @@
         "pages": [
           "sewer-line-emergency-repair",
           "grease-traps",
-          "clogged-drain-emergency"
+          "clogged-drain-emergency",
+          "drain-flange"
         ]
       },
       {
@@ -45,12 +46,15 @@
         "group": "Fixtures, Kitchen & Bath",
         "pages": [
           "overflowing-toilet-emergency",
+          "continuous-feed-garbage-disposal",
           "batch-feed-garbage-disposal",
+          "13-hp-garbage-disposal",
           "12-hp-garbage-disposal",
           "34-hp-garbage-disposal",
           "anti-jam-garbage-disposal-technology",
           "sound-insulation-garbage-disposal",
           "garbage-disposal-stainless-steel-grind-chamber",
+          "mounting-system-garbage-disposal",
           "loud-garbage-disposal-operation",
           "electrical-safety-standards-compliance-garbage-disposal",
           "oklahoma-plumbing-code-garbage-disposal"
@@ -76,7 +80,9 @@
           "flooded-basement",
           "plumbing-emergency-response",
           "stainless-steel-grind-system",
+          "p-trap-connection",
           "manufacturer-warranty",
+          "installation-warranty",
           "office-edmond",
           "office-yukon",
           "office-nichols-hills",
