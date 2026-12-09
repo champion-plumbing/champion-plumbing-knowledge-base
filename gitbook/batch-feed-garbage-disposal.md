@@ -10,7 +10,7 @@ Operation begins when food waste enters the grind chamber. The stopper or magnet
 
 ### Measurable attributes of a batch-feed disposer
 
-Batch feed disposal units carry motor power ratings between 1/2 HP and 1 HP. Most residential models use 1/2 HP for light-to-moderate kitchen use. Feed capacity per batch runs 1 to 1.5 liters, enough for a typical meal’s worth of vegetable scraps, soft food waste and small bones. Activation depends entirely on the stopper: no wall switch, no foot pedal and no separate power button exist. A [1/2 HP garbage disposal](https://champion-plumbing.mintlify.site/12-hp-garbage-disposal) motor appears in the most common configuration for batch feed models and handles everyday household loads. Homeowners who process larger volumes regularly may choose a [3/4 HP garbage disposal](https://champion-plumbing.mintlify.site/34-hp-garbage-disposal) that shortens grind time and processes tougher scraps in the same batch-feed format. [Mounting system for garbage disposal](https://champion-plumbing.mintlify.site/mounting-system-garbage-disposal) units remains identical across both feed types. [Stainless steel grind system](https://champion-plumbing.mintlify.site/stainless-steel-grind-system) appears in quality models of both batch feed and continuous feed units.
+Batch feed disposal units carry motor power ratings between 1/2 HP and 1 HP. Most residential models use 1/2 HP for light-to-moderate kitchen use. Feed capacity per batch runs 1 to 1.5 liters, enough for a typical meal’s worth of vegetable scraps, soft food waste and small bones. Activation depends entirely on the stopper: no wall switch, no foot pedal and no separate power button exist. A [1/2 HP garbage disposal](12-hp-garbage-disposal.md) motor appears in the most common configuration for batch feed models and handles everyday household loads. Homeowners who process larger volumes regularly may choose a [3/4 HP garbage disposal](34-hp-garbage-disposal.md) that shortens grind time and processes tougher scraps in the same batch-feed format. [Mounting system for garbage disposal](https://champion-plumbing.mintlify.site/mounting-system-garbage-disposal) units remains identical across both feed types. [Stainless steel grind system](stainless-steel-grind-system.md) appears in quality models of both batch feed and continuous feed units.
 
 ### Component parts of a batch feed garbage disposal
 
@@ -34,9 +34,9 @@ Installing batch feed garbage disposal requires shutting off power at the circui
 
 - [continuous feed garbage disposal](https://champion-plumbing.mintlify.site/continuous-feed-garbage-disposal)
 
-- [1/2 hp garbage disposal](https://champion-plumbing.mintlify.site/12-hp-garbage-disposal)
+- [1/2 hp garbage disposal](12-hp-garbage-disposal.md)
 
-- [3/4 hp garbage disposal](https://champion-plumbing.mintlify.site/34-hp-garbage-disposal)
+- [3/4 hp garbage disposal](34-hp-garbage-disposal.md)
 
 ---
 

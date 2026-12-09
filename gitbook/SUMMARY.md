@@ -30,7 +30,11 @@
 
 * [Overflowing Toilet Emergency](overflowing-toilet-emergency.md)
 * [Batch Feed Garbage Disposal](batch-feed-garbage-disposal.md)
+* [1/2 HP Garbage Disposal](12-hp-garbage-disposal.md)
+* [3/4 HP Garbage Disposal](34-hp-garbage-disposal.md)
 * [Anti-Jam Garbage Disposal Technology](anti-jam-garbage-disposal-technology.md)
+* [Sound Insulation Garbage Disposal](sound-insulation-garbage-disposal.md)
+* [Loud Garbage Disposal Operation](loud-garbage-disposal-operation.md)
 * [Electrical Safety Standards Compliance (Garbage Disposal)](electrical-safety-standards-compliance-garbage-disposal.md)
 
 ## Gas, Backflow & Sump
@@ -47,6 +51,7 @@
 * [Main Water Shut-off Valve](main-water-shut-off-valve.md)
 * [Flooded Basement](flooded-basement.md)
 * [Plumbing Emergency Response](plumbing-emergency-response.md)
+* [Stainless Steel Grind System](stainless-steel-grind-system.md)
 * [Champion Plumbing office in Edmond, OK](office-edmond.md)
 * [Champion Plumbing office in Midwest City, OK](office-midwest-city.md)
 * [Champion Plumbing office in Nichols Hills, OK](office-nichols-hills.md)
