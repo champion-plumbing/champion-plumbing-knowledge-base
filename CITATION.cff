@@ -4,7 +4,9 @@ title: "Champion Plumbing Knowledge Base"
 type: dataset
 authors:
   - name: "Champion Plumbing"
-date-released: 2026-11-04
+url: "https://github.com/champion-plumbing/champion-plumbing-knowledge-base"
+repository-code: "https://github.com/champion-plumbing/champion-plumbing-knowledge-base"
+date-released: 2026-12-03
 version: "1.0.0"
 keywords:
   - "emergency plumbing service"

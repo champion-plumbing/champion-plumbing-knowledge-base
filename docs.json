@@ -24,7 +24,8 @@
           "sewer-line-emergency-repair",
           "grease-traps",
           "clogged-drain-emergency",
-          "drain-flange"
+          "drain-flange",
+          "dishwasher-drain-inlet"
         ]
       },
       {
@@ -51,10 +52,14 @@
           "13-hp-garbage-disposal",
           "12-hp-garbage-disposal",
           "34-hp-garbage-disposal",
+          "waste-king-garbage-disposal",
+          "septic-safe-garbage-disposal",
           "anti-jam-garbage-disposal-technology",
           "sound-insulation-garbage-disposal",
           "garbage-disposal-stainless-steel-grind-chamber",
           "mounting-system-garbage-disposal",
+          "gasket-seal-garbage-disposal",
+          "wall-switch-garbage-disposal",
           "loud-garbage-disposal-operation",
           "electrical-safety-standards-compliance-garbage-disposal",
           "oklahoma-plumbing-code-garbage-disposal"
