@@ -6,7 +6,7 @@ A batch feed garbage disposal, called a batch-feed disposer, processes one measu
 
 ### How a batch feed garbage disposal works
 
-Operation begins when food waste enters the grind chamber. The stopper or magnetic cover lid is inserted to trigger the activation switch. That switch completes the circuit only when the lid sits fully in place, so the motor cannot run while the drain remains open. Grind chamber capacity on most units runs 30 oz to 50 oz per batch and therefore determines the practical load size for each cycle. The lid physically covers the opening throughout every grind cycle. This design keeps hands and utensils away from the chamber. [Continuous feed garbage disposal](https://champion-plumbing.mintlify.site/continuous-feed-garbage-disposal) models allow waste addition while the motor runs. Homeowners select batch feed models for safety in households with children.
+Operation begins when food waste enters the grind chamber. The stopper or magnetic cover lid is inserted to trigger the activation switch. That switch completes the circuit only when the lid sits fully in place, so the motor cannot run while the drain remains open. Grind chamber capacity on most units runs 30 oz to 50 oz per batch and therefore determines the practical load size for each cycle. The lid physically covers the opening throughout every grind cycle. This design keeps hands and utensils away from the chamber. [Continuous feed garbage disposal](continuous-feed-garbage-disposal.md) models allow waste addition while the motor runs. Homeowners select batch feed models for safety in households with children.
 
 ### Measurable attributes of a batch-feed disposer
 
@@ -32,7 +32,7 @@ Installing batch feed garbage disposal requires shutting off power at the circui
 
 - [google guaranteed plumber](https://champion-plumbing.mintlify.site/google-guaranteed-plumber)
 
-- [continuous feed garbage disposal](https://champion-plumbing.mintlify.site/continuous-feed-garbage-disposal)
+- [continuous feed garbage disposal](continuous-feed-garbage-disposal.md)
 
 - [1/2 hp garbage disposal](12-hp-garbage-disposal.md)
 

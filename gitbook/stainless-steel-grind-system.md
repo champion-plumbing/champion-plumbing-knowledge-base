@@ -18,7 +18,7 @@ A stainless steel grind system contains five primary parts that operate together
 
 - **Impeller:** The term impeller refers to any blade or lug in the assembly; in a 2-stage or 3-stage system, a second set of impellers handles material that passes the first stage.
 
-The grind ring assembly, which includes the ring, flywheel and impellers, receives the most attention when comparing disposal models. Its material and geometry control how finely waste is processed and how long the unit remains operational. [Continuous feed garbage disposal](https://champion-plumbing.mintlify.site/continuous-feed-garbage-disposal) models depend on this assembly for daily operation in residential kitchens across Edmond, OK.
+The grind ring assembly, which includes the ring, flywheel and impellers, receives the most attention when comparing disposal models. Its material and geometry control how finely waste is processed and how long the unit remains operational. [Continuous feed garbage disposal](continuous-feed-garbage-disposal.md) models depend on this assembly for daily operation in residential kitchens across Edmond, OK.
 
 ### Measurable attributes: hardness, torque and corrosion resistance
 

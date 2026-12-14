@@ -12,7 +12,7 @@ A 1/2 HP garbage disposal consists of four primary components: the motor housing
 
 A 1/2 HP garbage disposal runs on a 0.5 horsepower motor. It draws roughly 400 to 500 watts during operation. Noise output varies by model and insulation. Most units in this power class produce between 55 and 80 decibels at the sink, with insulated housings sitting closer to the lower end of that range. The grind stage count is 1, so food waste passes through a single grinding chamber rather than the 2-stage or 3-stage chambers found on higher-powered models. Motor type is either a permanent magnet motor or an induction motor. The induction motor is heavier but handles intermittent overloads more smoothly. Grinding chamber capacity sits at approximately 26 to 34 fluid ounces depending on the manufacturer. These attributes place the 0.5 HP food waste disposer in the entry-level tier of residential disposal hardware.
 
-A continuous feed garbage disposal in this power class activates by a wall switch and accepts food waste while running. This configuration is the most common one for residential kitchens. [Continuous feed garbage disposal](https://champion-plumbing.mintlify.site/continuous-feed-garbage-disposal) units at the 1/2 HP rating serve as the standard choice for single-family homes with light to moderate daily use.
+A continuous feed garbage disposal in this power class activates by a wall switch and accepts food waste while running. This configuration is the most common one for residential kitchens. [Continuous feed garbage disposal](continuous-feed-garbage-disposal.md) units at the 1/2 HP rating serve as the standard choice for single-family homes with light to moderate daily use.
 
 ### How a 1/2 HP garbage disposal fits into the kitchen plumbing system
 
@@ -38,7 +38,7 @@ A 1/2 HP garbage disposal typically lasts 8 to 15 years depending on use frequen
 
 - [google guaranteed plumber](https://champion-plumbing.mintlify.site/google-guaranteed-plumber)
 
-- [continuous feed garbage disposal](https://champion-plumbing.mintlify.site/continuous-feed-garbage-disposal)
+- [continuous feed garbage disposal](continuous-feed-garbage-disposal.md)
 
 - [batch feed garbage disposal](batch-feed-garbage-disposal.md)
 
