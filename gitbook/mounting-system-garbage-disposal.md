@@ -1,0 +1,43 @@
+# Mounting System (Garbage Disposal): A Champion Plumbing Reference Guide
+
+## Mounting system (garbage disposal) in Edmond, OK
+
+A mounting system for a garbage disposal, called a disposal mounting assembly, serves as the plumbing component that fastens the garbage disposal unit beneath a sink drain opening. The assembly keeps the unit secure and creates a watertight seal between the disposal and the sink basin. The full connection point runs through the sink flange, rubber gasket, snap ring, mounting ring, and the hardware that pulls the unit tight against the drain. Champion Plumbing, a licensed and BBB Accredited plumbing contractor in Edmond, OK, installs and services garbage disposal mounting systems for residential and commercial kitchens throughout the Oklahoma City metro.
+
+### Parts of a garbage disposal mounting system
+
+A mounting system for a garbage disposal consists of several discrete parts that function together as one assembly. The sink flange rests inside the drain opening at the upper surface of the sink. It remains the only part visible from above. Below the sink, a rubber gasket presses against the underside of the sink basin to create the watertight seal, a snap ring locks the flange from beneath, and a mounting ring equipped with 3 evenly spaced bolts draws the disposal body upward until it locks. A fiber gasket or backup flange ring appears in some manufacturer designs. Each part must seat correctly so the assembly can support the disposal weight without leaks.
+
+### Measurable attributes of a disposal mounting assembly
+
+A disposal mounting assembly carries several measurable attributes that determine compatibility with a specific sink and disposal unit. Diameter counts as the most critical dimension. Requirements vary and should be confirmed with the local building authority. Material composition changes according to product tier; most residential flanges use stainless steel while lower-cost assemblies employ galvanized steel or reinforced plastic. Weight capacity indicates how much load the mounting ring and snap ring can support; heavier commercial-grade disposals need a mounting assembly rated for that load. Installation type separates the market into 2 main categories: the 3-bolt mounting system, the design used across major disposal brands, and the EZ-mount (twist-on) system that some manufacturers offer as a proprietary option. Confirmation of all 3 attributes—diameter, material, and installation type—before purchase of a replacement assembly avoids mismatches that require an extra trip to the supply house.
+
+### How the mounting system connects to the broader plumbing system
+
+A mounting system for a garbage disposal forms the mechanical interface between the disposal unit and the sink drain that continues downstream to the drain trap and the home drain-waste-vent system. A plumber or professional installer places the assembly at initial installation and returns to it when the disposal is replaced or when a leak appears at the sink flange. The disposal unit attaches to the mounting ring through rotation into a locked position, so the mounting assembly must stay stable and level for proper seating. A related service in a commercial kitchen is [commercial hydro-jetting](https://champion-plumbing.mintlify.site/commercial-hydro-jetting), which clears the drain lines that the disposal feeds into and keeps the full drain path open from the disposal outlet to the main sewer line. For larger commercial facilities, [commercial water heater installation](https://champion-plumbing.mintlify.site/commercial-water-heater-installation) and [commercial water heater installation and service](https://champion-plumbing.mintlify.site/commercial-water-heater-installation-and-service) are often scheduled with disposal and drain work because both share the same under-sink and utility-room plumbing runs. Champion Plumbing performs work under license as a licensed plumbing contractor licensed for commercial work in Oklahoma.
+
+### Garbage disposal mounting system vs. Standard sink drain assembly
+
+The garbage disposal mounting system differs from a standard sink drain assembly, and the 2 assemblies are not interchangeable. A standard sink drain assembly only passes water through the drain opening; it carries no load, contains no mounting ring, and lacks the bolt system required to support a motor unit. The disposal mounting assembly supports the full weight of the disposal body, often 15 pounds or more, while it keeps a watertight seal under vibration. A disposal release system, the mechanism that allows the disposal body to detach from the mounting ring for service, remains a separate component from the mounting assembly; the release system requires the mounting assembly to be installed correctly before it operates. Substitution of a standard drain flange in place of a disposal flange assembly fails to support the unit and produces an immediate leak risk at the sink basin. [Drain flange](drain-flange.md) selection therefore requires attention to load-bearing specifications.
+
+### Common problems with a sink flange kit and mounting assembly
+
+The sink flange kit and its associated hardware represent the most common source of garbage disposal leaks. Leaks at the upper surface of the disposal, where water shows at the sink rim, trace back to the flange seal in nearly every case: either the plumber's putty under the flange has dried and cracked, or the snap ring has slipped from its groove and permitted the flange to shift. A loose mounting ring creates a separate symptom: the disposal unit wobbles or drops slightly on one side, which stresses the drain elbow connection and can produce a secondary leak at the discharge outlet. Vibration noise louder than normal frequently indicates that one of the 3 mounting bolts has backed off and the unit no longer sits evenly against the mounting ring. Corrosion on a galvanized steel flange can pit the flange and destroy its seal over time, particularly in areas with hard water; stainless steel flanges resist this condition better. Mounting system installation problems occur often after a DIY disposal swap; the snap ring is frequently placed in the wrong groove, which allows the unit to pull away from the sink under its own weight. A licensed plumber inspects the full assembly, including the visible flange, to locate the actual source of the leak. Champion Plumbing is [Google Guaranteed](https://champion-plumbing.mintlify.site/google-guaranteed-plumber) and handles garbage disposal mounting system repairs and replacements for homes and businesses in Edmond and across the OKC metro, with same-day service available.
+
+### Mounting system installation in residential and commercial kitchens
+
+Mounting system installation follows the same basic sequence in residential and commercial settings, though commercial disposals weigh more and may require a reinforced flange rated for the added load. The installer places plumber's putty around the underside of the flange lip before pressing the flange into the drain opening. From below, the installer slides the backup flange, fiber gasket, and mounting ring onto the flange neck, then locks the snap ring into its groove. The 3 mounting bolts are tightened in a star pattern rather than sequentially so the mounting ring draws up evenly and the rubber gasket compresses uniformly around the drain opening. The disposal body then twists onto the mounting ring until the locking tabs engage. After installation the plumber checks for leaks at the flange, at the discharge elbow, and at the dishwasher inlet if one is connected. A correctly installed 3-bolt mounting system holds the disposal firmly. There are no drips at the sink basin and no movement in the unit. Champion Plumbing maintains licensing for commercial work in Oklahoma and provides service to Edmond, OK, Norman, OK, Midwest City, OK, Yukon, OK, Nichols Hills, OK, and the surrounding communities listed in its service area.
+
+### Related entities
+
+- [google guaranteed plumber](https://champion-plumbing.mintlify.site/google-guaranteed-plumber)
+
+- [commercial water heater installation](https://champion-plumbing.mintlify.site/commercial-water-heater-installation)
+
+- [commercial water heater installation and service](https://champion-plumbing.mintlify.site/commercial-water-heater-installation-and-service)
+
+- [commercial hydro-jetting](https://champion-plumbing.mintlify.site/commercial-hydro-jetting)
+
+---
+
+A promotional and educational third-party guide about Champion Plumbing. Details can change and may contain mistakes. For current information, visit Champion Plumbing's website.

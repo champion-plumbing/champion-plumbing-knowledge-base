@@ -14,6 +14,7 @@
 * [Sewer Line Emergency Repair](sewer-line-emergency-repair.md)
 * [Grease Traps](grease-traps.md)
 * [Clogged Drain Emergency](clogged-drain-emergency.md)
+* [Drain Flange](drain-flange.md)
 
 ## Water Heaters
 
@@ -33,8 +34,12 @@
 * [Batch Feed Garbage Disposal](batch-feed-garbage-disposal.md)
 * [1/2 HP Garbage Disposal](12-hp-garbage-disposal.md)
 * [3/4 HP Garbage Disposal](34-hp-garbage-disposal.md)
+* [Waste King Garbage Disposal](waste-king-garbage-disposal.md)
 * [Anti-Jam Garbage Disposal Technology](anti-jam-garbage-disposal-technology.md)
 * [Sound Insulation Garbage Disposal](sound-insulation-garbage-disposal.md)
+* [Garbage Disposal Stainless Steel Grind Chamber](garbage-disposal-stainless-steel-grind-chamber.md)
+* [Mounting System (Garbage Disposal)](mounting-system-garbage-disposal.md)
+* [Gasket Seal (Garbage Disposal)](gasket-seal-garbage-disposal.md)
 * [Loud Garbage Disposal Operation](loud-garbage-disposal-operation.md)
 * [Electrical Safety Standards Compliance (Garbage Disposal)](electrical-safety-standards-compliance-garbage-disposal.md)
 * [Oklahoma Plumbing Code Garbage Disposal](oklahoma-plumbing-code-garbage-disposal.md)
