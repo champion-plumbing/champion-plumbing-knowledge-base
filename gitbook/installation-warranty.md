@@ -6,7 +6,7 @@ A Service Guarantee or Workmanship Warranty provides contractual protection agai
 
 ### Scope and parts of an installation warranty
 
-Four elements define Installation Warranty coverage: the Terms and Conditions, the Coverage Details, the Duration Limit, and the Claim Process. Terms and Conditions establish the conditions that create a valid claim and identify actions that void coverage such as homeowner modifications or use of incompatible parts. Coverage Details list the exact labor tasks included such as pipe connections, fixture seating, pressure testing, and sealing while they exclude damage from manufacturer defects that instead fall under a separate [manufacturer warranty](https://champion-plumbing.mintlify.site/manufacturer-warranty). The Claim Process outlines the steps a homeowner follows to report a failure and the records the installer needs to fulfill the guarantee.
+Four elements define Installation Warranty coverage: the Terms and Conditions, the Coverage Details, the Duration Limit, and the Claim Process. Terms and Conditions establish the conditions that create a valid claim and identify actions that void coverage such as homeowner modifications or use of incompatible parts. Coverage Details list the exact labor tasks included such as pipe connections, fixture seating, pressure testing, and sealing while they exclude damage from manufacturer defects that instead fall under a separate [manufacturer warranty](manufacturer-warranty.md). The Claim Process outlines the steps a homeowner follows to report a failure and the records the installer needs to fulfill the guarantee.
 
 The installing contractor serves as the warranty provider instead of the product manufacturer. A plumber who installs a garbage disposal holds responsibility for the labor guarantee while the appliance brand holds responsibility for the product warranty on the unit. Disputes occur frequently. Retention of both documents after any installation prevents uncertainty about responsibility when an issue appears. Champion Plumbing maintains licensing as a licensed plumbing contractor and completes work according to those licensing standards in multiple Oklahoma communities. Homeowners can review information on [Google Guaranteed Plumbing Service](google-guaranteed-plumbing-service.md) or [BBB Accredited Plumbing Service](bbb-accredited-plumbing-service.md) for details on additional protections.
 
@@ -38,7 +38,7 @@ An extended installation warranty on a sewer line replacement merits written con
 
 - [google guaranteed plumber](https://champion-plumbing.mintlify.site/google-guaranteed-plumber)
 
-- [manufacturer warranty](https://champion-plumbing.mintlify.site/manufacturer-warranty)
+- [manufacturer warranty](manufacturer-warranty.md)
 
 ---
 

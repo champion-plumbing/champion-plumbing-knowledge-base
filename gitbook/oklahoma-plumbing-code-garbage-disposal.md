@@ -26,7 +26,7 @@ In commercial properties, garbage disposal plumbing connects with grease trap re
 
 ### Garbage disposal installation standards: what a compliant installation includes
 
-Air gaps or high-loop configurations for the dishwasher drain form part of the installation requirements in Oklahoma, although the exact rule depends on the local jurisdiction's adopted amendment version. [Dishwasher Drain Inlet](https://champion-plumbing.mintlify.site/dishwasher-drain-inlet) connections must follow precise sequence rules under the code.
+Air gaps or high-loop configurations for the dishwasher drain form part of the installation requirements in Oklahoma, although the exact rule depends on the local jurisdiction's adopted amendment version. [Dishwasher Drain Inlet](dishwasher-drain-inlet.md) connections must follow precise sequence rules under the code.
 
 Water heater installations located in the same kitchen follow a parallel compliance route. [Commercial water heater installation](https://champion-plumbing.mintlify.site/commercial-water-heater-installation) and [commercial water heater installation and service](https://champion-plumbing.mintlify.site/commercial-water-heater-installation-and-service) fall under separate sections of the Oklahoma Plumbing Code, yet they share the identical inspection and permit process used for disposal work during commercial build-outs or remodels. The property owner must select an installer who carries licensing appropriate to the scope of work.
 

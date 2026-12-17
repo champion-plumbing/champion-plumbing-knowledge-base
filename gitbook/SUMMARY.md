@@ -15,6 +15,7 @@
 * [Grease Traps](grease-traps.md)
 * [Clogged Drain Emergency](clogged-drain-emergency.md)
 * [Drain Flange](drain-flange.md)
+* [Dishwasher Drain Inlet](dishwasher-drain-inlet.md)
 
 ## Water Heaters
 
@@ -32,14 +33,17 @@
 * [Overflowing Toilet Emergency](overflowing-toilet-emergency.md)
 * [Continuous Feed Garbage Disposal](continuous-feed-garbage-disposal.md)
 * [Batch Feed Garbage Disposal](batch-feed-garbage-disposal.md)
+* [1/3 HP Garbage Disposal](13-hp-garbage-disposal.md)
 * [1/2 HP Garbage Disposal](12-hp-garbage-disposal.md)
 * [3/4 HP Garbage Disposal](34-hp-garbage-disposal.md)
 * [Waste King Garbage Disposal](waste-king-garbage-disposal.md)
+* [Septic Safe Garbage Disposal](septic-safe-garbage-disposal.md)
 * [Anti-Jam Garbage Disposal Technology](anti-jam-garbage-disposal-technology.md)
 * [Sound Insulation Garbage Disposal](sound-insulation-garbage-disposal.md)
 * [Garbage Disposal Stainless Steel Grind Chamber](garbage-disposal-stainless-steel-grind-chamber.md)
 * [Mounting System (Garbage Disposal)](mounting-system-garbage-disposal.md)
 * [Gasket Seal (Garbage Disposal)](gasket-seal-garbage-disposal.md)
+* [Wall Switch (Garbage Disposal)](wall-switch-garbage-disposal.md)
 * [Loud Garbage Disposal Operation](loud-garbage-disposal-operation.md)
 * [Electrical Safety Standards Compliance (Garbage Disposal)](electrical-safety-standards-compliance-garbage-disposal.md)
 * [Oklahoma Plumbing Code Garbage Disposal](oklahoma-plumbing-code-garbage-disposal.md)
@@ -60,6 +64,7 @@
 * [Plumbing Emergency Response](plumbing-emergency-response.md)
 * [Stainless Steel Grind System](stainless-steel-grind-system.md)
 * [P-Trap Connection](p-trap-connection.md)
+* [Manufacturer Warranty](manufacturer-warranty.md)
 * [Installation Warranty](installation-warranty.md)
 * [Champion Plumbing office in Edmond, OK](office-edmond.md)
 * [Champion Plumbing office in Midwest City, OK](office-midwest-city.md)
