@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Champion Plumbing Knowledge Base",
+  "name": "Edmond Plumbing Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -31,7 +31,8 @@
       {
         "group": "Water Heaters",
         "pages": [
-          "no-hot-water-emergency"
+          "no-hot-water-emergency",
+          "tankless-water-heater-systems-for-businesses"
         ]
       },
       {
@@ -40,13 +41,15 @@
           "slab-leak-detection",
           "acoustic-leak-detection",
           "localized-pipe-repair",
-          "burst-pipe-emergency"
+          "burst-pipe-emergency",
+          "leak-detection-in-commercial-settings"
         ]
       },
       {
         "group": "Fixtures, Kitchen & Bath",
         "pages": [
           "overflowing-toilet-emergency",
+          "plumbing-fixture-installation",
           "continuous-feed-garbage-disposal",
           "batch-feed-garbage-disposal",
           "13-hp-garbage-disposal",
@@ -74,7 +77,8 @@
       {
         "group": "Standards & Licensing",
         "pages": [
-          "oklahoma-plumbing-emergency-code"
+          "oklahoma-plumbing-emergency-code",
+          "licensed-for-commercial-work-in-oklahoma"
         ]
       },
       {
@@ -84,6 +88,7 @@
           "main-water-shut-off-valve",
           "flooded-basement",
           "plumbing-emergency-response",
+          "asme-plumbing-standards",
           "stainless-steel-grind-system",
           "p-trap-connection",
           "manufacturer-warranty",
