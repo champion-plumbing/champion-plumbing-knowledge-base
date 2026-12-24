@@ -20,6 +20,7 @@
 ## Water Heaters
 
 * [No Hot Water Emergency](no-hot-water-emergency.md)
+* [Tankless Water Heater Systems for Businesses](tankless-water-heater-systems-for-businesses.md)
 
 ## Pipes & Leaks
 
@@ -55,6 +56,7 @@
 ## Standards & Licensing
 
 * [Oklahoma Plumbing Emergency Code](oklahoma-plumbing-emergency-code.md)
+* [Licensed for commercial work in Oklahoma](licensed-for-commercial-work-in-oklahoma.md)
 
 ## More Topics
 
@@ -62,6 +64,7 @@
 * [Main Water Shut-off Valve](main-water-shut-off-valve.md)
 * [Flooded Basement](flooded-basement.md)
 * [Plumbing Emergency Response](plumbing-emergency-response.md)
+* [ASME Plumbing Standards](asme-plumbing-standards.md)
 * [Stainless Steel Grind System](stainless-steel-grind-system.md)
 * [P-Trap Connection](p-trap-connection.md)
 * [Manufacturer Warranty](manufacturer-warranty.md)
