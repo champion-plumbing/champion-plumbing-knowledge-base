@@ -32,6 +32,7 @@
 ## Fixtures, Kitchen & Bath
 
 * [Overflowing Toilet Emergency](overflowing-toilet-emergency.md)
+* [Plumbing Fixture Installation](plumbing-fixture-installation.md)
 * [Continuous Feed Garbage Disposal](continuous-feed-garbage-disposal.md)
 * [Batch Feed Garbage Disposal](batch-feed-garbage-disposal.md)
 * [1/3 HP Garbage Disposal](13-hp-garbage-disposal.md)
