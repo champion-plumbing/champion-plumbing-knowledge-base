@@ -28,6 +28,7 @@
 * [Acoustic Leak Detection](acoustic-leak-detection.md)
 * [Localized Pipe Repair](localized-pipe-repair.md)
 * [Burst Pipe Emergency](burst-pipe-emergency.md)
+* [Leak Detection in Commercial Settings](leak-detection-in-commercial-settings.md)
 
 ## Fixtures, Kitchen & Bath
 

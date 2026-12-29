@@ -14,7 +14,7 @@ The credential contains several component parts. Requirements can vary and must 
 
 Licensed for commercial work in Oklahoma carries several measurable attributes that contractors and property owners can verify before work begins. Jurisdiction extends across all 77 Oklahoma counties. No county-by-county endorsement is required, so the license remains valid statewide without further filings. License status appears as either active or inactive. The Construction Industries Board maintains a public lookup that lets anyone confirm a contractor’s current status, license number, and expiration date prior to signing a contract.
 
-Champion Plumbing is licensed for commercial work in Oklahoma, which means its technicians can legally deliver the full scope of commercial plumbing services described above anywhere in the state. Checking that status in the CIB database before a project starts offers a straightforward protection for the property owner. [Leak Detection in Commercial Settings](https://champion-plumbing.mintlify.site/leak-detection-in-commercial-settings) requires the same active commercial license.
+Champion Plumbing is licensed for commercial work in Oklahoma, which means its technicians can legally deliver the full scope of commercial plumbing services described above anywhere in the state. Checking that status in the CIB database before a project starts offers a straightforward protection for the property owner. [Leak Detection in Commercial Settings](leak-detection-in-commercial-settings.md) requires the same active commercial license.
 
 ### How the commercial license relates to the broader licensing system
 
