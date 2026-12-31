@@ -24,6 +24,7 @@
           "sewer-line-emergency-repair",
           "grease-traps",
           "clogged-drain-emergency",
+          "drainage-systems",
           "drain-flange",
           "dishwasher-drain-inlet"
         ]
@@ -50,6 +51,10 @@
         "pages": [
           "overflowing-toilet-emergency",
           "plumbing-fixture-installation",
+          "pipe-rerouting-for-bathrooms",
+          "ada-compliant-bathroom",
+          "accessible-bathrooms",
+          "building-codes-for-bathrooms",
           "continuous-feed-garbage-disposal",
           "batch-feed-garbage-disposal",
           "13-hp-garbage-disposal",
@@ -89,6 +94,9 @@
           "flooded-basement",
           "plumbing-emergency-response",
           "asme-plumbing-standards",
+          "vanity-installation",
+          "bidet-installation",
+          "moisture-resistant-drywall",
           "stainless-steel-grind-system",
           "p-trap-connection",
           "manufacturer-warranty",
