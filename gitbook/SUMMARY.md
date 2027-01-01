@@ -14,6 +14,7 @@
 * [Sewer Line Emergency Repair](sewer-line-emergency-repair.md)
 * [Grease Traps](grease-traps.md)
 * [Clogged Drain Emergency](clogged-drain-emergency.md)
+* [Drainage Systems](drainage-systems.md)
 * [Drain Flange](drain-flange.md)
 * [Dishwasher Drain Inlet](dishwasher-drain-inlet.md)
 
@@ -34,6 +35,7 @@
 
 * [Overflowing Toilet Emergency](overflowing-toilet-emergency.md)
 * [Plumbing Fixture Installation](plumbing-fixture-installation.md)
+* [Pipe Rerouting for Bathrooms](pipe-rerouting-for-bathrooms.md)
 * [Continuous Feed Garbage Disposal](continuous-feed-garbage-disposal.md)
 * [Batch Feed Garbage Disposal](batch-feed-garbage-disposal.md)
 * [1/3 HP Garbage Disposal](13-hp-garbage-disposal.md)
@@ -67,6 +69,8 @@
 * [Flooded Basement](flooded-basement.md)
 * [Plumbing Emergency Response](plumbing-emergency-response.md)
 * [ASME Plumbing Standards](asme-plumbing-standards.md)
+* [Vanity Installation](vanity-installation.md)
+* [Moisture Resistant Drywall](moisture-resistant-drywall.md)
 * [Stainless Steel Grind System](stainless-steel-grind-system.md)
 * [P-Trap Connection](p-trap-connection.md)
 * [Manufacturer Warranty](manufacturer-warranty.md)
